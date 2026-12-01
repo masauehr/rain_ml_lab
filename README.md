@@ -3,7 +3,7 @@
 **午前の観測から、午後の大雨を当てられるか。** 沖縄本島（那覇・名護）の7〜9月で、`ExtraTreesClassifier` を `RandomForest`・ロジスティック回帰・単純な基準と比べる機械学習の学習プロジェクト。
 
 詳しくは [MANUAL.md](MANUAL.md) / [REPORT.md](REPORT.md) / [PLAN.md](PLAN.md) を参照。
-用語が難しいときは [GLOSSARY.md](GLOSSARY.md)（初心者向けの用語集）、動かして学ぶなら [notebooks/](notebooks/README.md)（Jupyter 7本）へ。
+用語が難しいときは [GLOSSARY.md](GLOSSARY.md)（初心者向けの用語集）、動かして学ぶなら [notebooks/](notebooks/README.md)（Jupyter 8本。初めてなら [07](notebooks/07_beginner_text.ipynb)）へ。
 
 > データは気象庁「過去の気象データ検索」の時別値を加工して作成（出典: 気象庁）。個人データは使っていない。
 
