@@ -36,7 +36,7 @@ python -m venv .venv; .venv\Scripts\pip install -r requirements.txt
 .venv\Scripts\jupyter lab notebooks/
 ```
 
-> Windows のグラフの日本語は、Yu Gothic・Meiryo が自動で選ばれます（07 のみ対応。ほかのノートはフォント指定が Mac 向けのため、四角になるときは `plt.rcParams["font.family"]` に `"Yu Gothic"` を足してください）。
+> Windows のグラフの日本語は、全ノートで Yu Gothic・Meiryo が自動で選ばれます。それでも四角になるときは、冒頭の `plt.rcParams["font.family"]` に、お使いのPCにある日本語フォント名を足してください。
 
 - 全ノート、**データは `data/` に入っています**（取得しなくても動く）。ただし **05 の§5・§7だけは、風の追加データ `data/wind_hourly.csv`**（`src/fetch_wind.py`で約2時間）が必要です。ない場合は、案内を表示して、その部分を飛ばします。
 - 実行時間は、**00・01・06 は数十秒〜数分、02〜04・05 は数分〜十数分**です（木の数を100に減らした簡易版）。
