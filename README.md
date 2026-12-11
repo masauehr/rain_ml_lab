@@ -48,9 +48,17 @@
 ## 使い方
 
 ```
+# Mac / Linux
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python -m unittest discover -s tests
 .venv/bin/python src/run_phase1.py      # 〜 run_phase4.py
+```
+
+```
+# Windows（PowerShell）
+python -m venv .venv; .venv\Scripts\pip install -r requirements.txt
+.venv\Scripts\python -m unittest discover -s tests
+.venv\Scripts\python src\run_phase1.py      # 〜 run_phase4.py
 ```
 
 データの再取得（約5時間）は MANUAL.md を参照。`run_phase5.py`（2025年の最終評価）は使用済みのため、再実行は拒否される。

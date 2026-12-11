@@ -7,10 +7,22 @@
 ## セットアップ
 
 ```
+# Mac / Linux
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 .venv/bin/python -m unittest discover -s tests     # 4件
 ```
+
+Windows（PowerShell）では、`.venv/bin/` を `.venv\Scripts\` に読み替える。
+
+```
+# Windows（PowerShell）
+python -m venv .venv
+.venv\Scripts\pip install -r requirements.txt
+.venv\Scripts\python -m unittest discover -s tests     # 4件
+```
+
+以降のコマンドも同様（例: `.venv\Scripts\python src\run_phase1.py`）。
 
 ## データ
 
@@ -69,7 +81,7 @@ python3 -m venv .venv
 
 `notebooks/` に、用語と手法を実データで学ぶ Jupyter が8本ある（00 データ / 01 評価 / 02 木と森 / 03 不確かさ / 04 重要度 / 05 風の収束量 / 06 校正 / 07 はじめての機械学習）。
 **初めての方は `07_beginner_text.ipynb`（1ファイルで完結。用語説明つきで、基準→評価の分け方→指標→4手法→不確かさ→重要度→目的の変更→結論まで）から**読む。
-`.venv/bin/jupyter lab notebooks/` で開く。05 の一部だけ、`data/wind_hourly.csv` が必要。読む順と結果は [notebooks/README.md](notebooks/README.md)。
+Mac は `.venv/bin/jupyter lab notebooks/`、Windows（PowerShell）は `.venv\Scripts\jupyter lab notebooks/` で開く。05 の一部だけ、`data/wind_hourly.csv` が必要。読む順と結果は [notebooks/README.md](notebooks/README.md)。
 コミットするノートは出力を消してある。
 
 ## 設定の要点
